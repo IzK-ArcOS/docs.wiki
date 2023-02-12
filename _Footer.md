@@ -1,0 +1,1 @@
+Thank you for checking out ArcOS! Got any questions or comments? Feel free to create an issue or to [send me an e-mail](mailto:izaak.kuipers@gmail.com).
