@@ -1,5 +1,3 @@
-# Getting Started
-
 This page provides information you can use to run ArcOS yourself. You will set up the frontend and an ArcAPI instance for running your files
 
 ## Running the frontend
