@@ -9,8 +9,6 @@ Below you'll find the configuration options you can change. ArcTerm's configurat
 | `prompt`      | `string`      | `[&u]: [~/&p] $ `                     | The prompt text. Parts surrounded with `[]` will be colored according to `promptColor`. |
 | `promptColor` | `Color`       | `green`                               | The accent color of ArcTerm.                                                            |
 | `greeting`    | `string`      | `ArcTerm & ArcOS v (...) ArcOS team.` | The greeting you see below the ArcTerm ASCII (if enabled)                               |
-| `width`       | `number`      | `700`                                 | The initial window width of app `ArcTerm`                                               |
-| `height`      | `number`      | `420`                                 | The initial window height of app `ArcTerm`                                              |
 | `noLogo`      | `yes` or `no` | `no`                                  | Decides if the ArcTerm ASCII is shown or not                                            |
 
 ### Interface Color
